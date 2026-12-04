@@ -181,7 +181,7 @@ dialog {
   }
 
   &.deny {
-    background-color: #eb4034;
+    background-color: #535b59;
   }
 
   color: white;
@@ -245,15 +245,14 @@ dialog {
   }
 }
 
-/* Evil red bg */
 #deleteButton {
   width: 100%;
 
   &:hover {
     color: white;
     opacity: 1;
-    border-color: red;
-    background-color: red;
+    border-color: #404846;
+    background-color: #404846;
   }
 }
 
@@ -384,10 +383,6 @@ dialog {
   padding: 2px 10px;
   background-color: #eee;
   border-radius: 10px;
-}
-
-#clickLogin {
-  background-color: red;
 }
 
 #openOptions {
@@ -598,12 +593,12 @@ select {
 /* Auto Duo interface */
 :root {
   color-scheme: light dark;
-  --page: #f2f6f3;
+  --page: #f5f5f5;
   --surface: #ffffff;
-  --soft: #f0f7f2;
-  --text: #172a22;
-  --muted: #64776c;
-  --line: #dce8df;
+  --soft: #f3f3f3;
+  --text: #222222;
+  --muted: #707070;
+  --line: #e2e2e2;
   --accent: #147d52;
   --accent-dark: #096440;
 }
@@ -682,7 +677,7 @@ input, select {
   border: 1px solid var(--line);
   border-radius: 16px;
   padding: 20px 14px;
-  box-shadow: 0 8px 26px rgba(27, 73, 48, .05);
+  box-shadow: 0 8px 26px rgba(0, 0, 0, .05);
 }
 .screen h2 { font-size: 19px; letter-spacing: -.5px; margin: 0 0 3px; }
 .screen h4 { padding: 0 4px; }
@@ -700,10 +695,10 @@ input, select {
 #settings table { padding: 0; }
 #settings th, #settings td { padding: 7px 3px; }
 #deviceSettingsDiv { border-color: var(--line); }
-#deleteButton { background: #fff3f1; color: #a7342c; }
-#deleteButton:hover { background: #a7342c; color: #fff; border-color: #a7342c; }
+#deleteButton { background: #e9ebea; color: #343b39; }
+#deleteButton:hover { background: #404846; color: #fff; border-color: #404846; }
 .approve { background: var(--accent); }
-.deny { background: #b9473d; }
+.deny { background: #535b59; }
 
 html.options-page { min-width: 0; max-width: none; min-height: 100%; }
 .options-page body { padding: 40px 20px; }
@@ -728,16 +723,16 @@ html.options-page { min-width: 0; max-width: none; min-height: 100%; }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --page: #111d18;
-    --surface: #1c2b23;
-    --soft: #25392d;
-    --text: #edf7f0;
-    --muted: #a4b9aa;
-    --line: #344b3b;
+    --page: #181818;
+    --surface: #242424;
+    --soft: #303030;
+    --text: #f1f1f1;
+    --muted: #b0b0b0;
+    --line: #404040;
     --accent: #70daa3;
     --accent-dark: #a0ecc1;
   }
   button { background: #27966a; color: #fff; }
   button:hover { background: #197c53; }
-  #deleteButton { background: #4a2928; color: #ffb8af; }
+  #deleteButton { background: #454b49; color: #f1f1f1; }
 }

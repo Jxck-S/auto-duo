@@ -16,8 +16,8 @@ let tutorialFlash = new Timer(
   async () => {
     let flash = ++flashes % 2 == 0;
     nextButton.style.color = flash ? defaultColor : "white";
-    nextButton.style.backgroundColor = flash ? defaultBGColor : "red";
-    nextButton.style.borderColor = flash ? defaultBorder : "red";
+    nextButton.style.backgroundColor = flash ? defaultBGColor : "#855000";
+    nextButton.style.borderColor = flash ? defaultBorder : "#855000";
     if (flashes > 5) tutorialFlash.stop();
   },
   300,
@@ -276,7 +276,6 @@ let gear = document.getElementById("gear");
 gear.addEventListener("click", async function () {
   // If we are now in settings
   if ((inSettings = !inSettings)) {
-    // Set gear color to red
     changeScreen("settings");
   } else {
     // In case the data was tampered with in the settings
@@ -590,7 +589,7 @@ async function changeScreen(id) {
       splash.innerHTML = "Click to approve Duo Mobile logins.";
       pushButton.innerText = "Login";
       inSettings = true;
-      gear.style.fill = "red";
+      gear.style.fill = "#147d52";
       break;
     }
     case "main": {

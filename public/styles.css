@@ -179,7 +179,7 @@ dialog {
     }
 
     &.deny {
-        background-color: #eb4034;
+        background-color: #535b59;
     }
 
     color: white;
@@ -351,10 +351,6 @@ dialog {
     padding: 2px 10px;
     background-color: #eee;
     border-radius: 10px;
-}
-
-#clickLogin {
-    background-color: red;
 }
 
 #openOptions {
